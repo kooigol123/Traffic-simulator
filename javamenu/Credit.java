@@ -30,10 +30,10 @@ public class Credit extends JPanel {
 
     private final Member[] members = {
         new Member("นายณกรณ์ เวชยัณต์", "6730200103", "/Image/Person1.jpg"),
-        new Member("นางสาวธาราทิพย์ บัวดำ", "6730200197", "/Image/Person1.jpg"),
-        new Member("นายพรพล วงศ์ปัญจพล", "6730200260", "/Image/Person1.jpg"),
-        new Member("นายพีรพัฒน์ ฉัตรสิริโชค", "6730200286", "/Image/Person1.jpg"),
-        new Member("นายอนุภัทร สมบัติศรี", "6730200375", "/Image/Person1.jpg")
+        new Member("นางสาวธาราทิพย์ บัวดำ", "6730200197", "/Image/Person2.jpg"),
+        new Member("นายพรพล วงศ์ปัญจพล", "6730200260", "/Image/Person3.jpg"),
+        new Member("นายพีรพัฒน์ ฉัตรสิริโชค", "6730200286", "/Image/Person4.jpg"),
+        new Member("นายอนุภัทร สมบัติศรี", "6730200375", "/Image/Person5.jpg")
     };
 
     private JPanel createCard(Member m) {
